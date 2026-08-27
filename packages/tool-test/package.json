@@ -1,0 +1,13 @@
+{
+  "name": "@ai-agent-study/tool-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node hello-langchain.mjs"
+  },
+  "dependencies": {
+    "@langchain/openai": "^1.5.10",
+    "dotenv": "^17.4.2"
+  }
+}

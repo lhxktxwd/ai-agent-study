@@ -1,0 +1,10 @@
+{
+  "name": "ai-agent-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Agent 学习项目（pnpm workspace monorepo）",
+  "scripts": {
+    "tool-test": "pnpm --filter @ai-agent-study/tool-test dev"
+  },
+  "license": "ISC"
+}
